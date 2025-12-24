@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+google-cloud-vision
+pymupdf
+vertexai
+pillow
+python-multipart
+pydantic
+google-cloud-aiplatform
